@@ -4,6 +4,8 @@ A complete, reproducible setup for running **1979 Bell Labs Research Unix 7th Ed
 
 ![Unix V7 boot screen](assets/unix-v7-boot.png)
 
+> **Important:** You need your own copy of the original Unix distribution archives before using this setup. Download [Research Unix V7 (`v7.tar.gz`)](https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tar.gz) and [2BSD (`spencer_2bsd.tar.gz`)](https://www.tuhs.org/Archive/Distributions/UCB/2BSD/spencer_2bsd.tar.gz) from the TUHS archive.
+
 ---
 
 ## 1. Sources & Emulated Hardware
