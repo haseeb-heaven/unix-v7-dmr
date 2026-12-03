@@ -27,11 +27,11 @@ brew install simh
 mkdir -p ~/unix-v7 && cd ~/unix-v7
 
 # 1. Bell Labs Research Unix V7 (1979)
-curl -fL "https://tuhs.org" -o v7.tar.gz
+curl -fL "https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tar.gz" -o v7.tar.gz
 tar -xzf v7.tar.gz
 
 # 2. UC Berkeley 2BSD (1979 - Bill Joy's vi, ex, csh, termcap)
-curl -fL "https://tuhs.org" -o 2bsd.tar.gz
+curl -fL "https://www.tuhs.org/Archive/Distributions/UCB/2BSD/spencer_2bsd.tar.gz" -o 2bsd.tar.gz
 mkdir -p 2bsd && tar -xzf 2bsd.tar.gz -C 2bsd
 ```
 
@@ -143,3 +143,12 @@ sim> quit
 ## 6. 1979 K&R C Notes (PDP-11/70)
 * **Pre-ANSI Function Syntax:** Parameter types are declared after the parameter list (`int rnd(m) int m; { ... }`). Keywords like `void`, `const`, `signed`, `long long`, and format specifiers like `%zu` do not exist.
 * **Data Type Sizes:** `char` = `1` byte, `short`/`int`/`unsigned`/all pointers = `2` bytes (`16-bit`), `long`/`float`/`time_t`/`off_t` = `4` bytes (`32-bit`), `double` = `8` bytes, `struct stat` = `30` bytes.
+
+---
+
+## Upstream Archives & Source Links
+
+- [Research Unix V7 Tape](https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tar.gz)
+- [2BSD Distribution](https://www.tuhs.org/Archive/Distributions/UCB/2BSD/spencer_2bsd.tar.gz)
+- [Browsable 1979 Unix V7 Source Tree](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7)
+- [Open SIMH PDP-11 Simulator](https://github.com/open-simh/simh)
