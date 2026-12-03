@@ -29,7 +29,7 @@ brew install simh
 mkdir -p ~/unix-v7 && cd ~/unix-v7
 
 # 1. Bell Labs Research Unix V7 (1979)
-curl -fL "https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tar.gz" -o v7.tar.gz
+curl -fL "https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tap.gz"
 tar -xzf v7.tar.gz
 
 # 2. UC Berkeley 2BSD (1979 - Bill Joy's vi, ex, csh, termcap)
