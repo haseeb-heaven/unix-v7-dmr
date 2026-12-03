@@ -4,7 +4,7 @@ A complete, reproducible setup for running **1979 Bell Labs Research Unix 7th Ed
 
 ![Unix V7 boot screen](assets/unix-v7-boot.png)
 
-> **Important:** You need your own copy of the original Unix distribution archives before using this setup. Download [Research Unix V7 (`v7.tar.gz`)](https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tar.gz) and [2BSD (`spencer_2bsd.tar.gz`)](https://www.tuhs.org/Archive/Distributions/UCB/2BSD/spencer_2bsd.tar.gz) from the TUHS archive.
+> **Important:** You need your own copy of the original Unix distribution archives before using this setup. Download [Research Unix V7](https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tap.gz) and [2BSD](https://www.tuhs.org/Archive/Distributions/UCB/2BSD/spencer_2bsd.tar.gz) from the TUHS archive.
 
 ---
 
@@ -150,7 +150,7 @@ sim> quit
 
 ## Upstream Archives & Source Links
 
-- [Research Unix V7 Tape](https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tar.gz)
+- [Research Unix V7 Tape](https://www.tuhs.org/Archive/Distributions/Research/Keith_Bostic_v7/v7.tap.gz)
 - [2BSD Distribution](https://www.tuhs.org/Archive/Distributions/UCB/2BSD/spencer_2bsd.tar.gz)
 - [Browsable 1979 Unix V7 Source Tree](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7)
 - [Open SIMH PDP-11 Simulator](https://github.com/open-simh/simh)
