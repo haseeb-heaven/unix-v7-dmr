@@ -1,0 +1,7 @@
+*.dsk
+*.tap
+*.tar
+*.tar.gz
+2bsd/
+.commandcode/
+.opencode/
